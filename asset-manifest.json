@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/climax-coaches/static/css/main.fef9f634.css",
+    "main.js": "/climax-coaches/static/js/main.679994f2.js",
+    "static/js/453.48846132.chunk.js": "/climax-coaches/static/js/453.48846132.chunk.js",
+    "static/media/manwalking.jpg": "/climax-coaches/static/media/manwalking.35d7df35d7078efe7b7e.jpg",
+    "static/media/sonflowercut.png": "/climax-coaches/static/media/sonflowercut.bfbf7f3e357b8a588013.png",
+    "static/media/town.png": "/climax-coaches/static/media/town.8e5ad439a35c35291353.png",
+    "static/media/kericho.png": "/climax-coaches/static/media/kericho.10c86f486f0cc1b5d899.png",
+    "static/media/b2photo.jpeg": "/climax-coaches/static/media/b2photo.6ae26a688e3885b5c397.jpeg",
+    "static/media/sunset.jpg": "/climax-coaches/static/media/sunset.21769d40ac7e71b9db41.jpg",
+    "static/media/kisumuimage.png": "/climax-coaches/static/media/kisumuimage.f053384c37173a3011bb.png",
+    "static/media/sunsetatthebeach.jpeg": "/climax-coaches/static/media/sunsetatthebeach.edcf3a3291584137937c.jpeg",
+    "static/media/rain-climax.jpg": "/climax-coaches/static/media/rain-climax.b86f339aee2d52910b17.jpg",
+    "index.html": "/climax-coaches/index.html",
+    "main.fef9f634.css.map": "/climax-coaches/static/css/main.fef9f634.css.map",
+    "main.679994f2.js.map": "/climax-coaches/static/js/main.679994f2.js.map",
+    "453.48846132.chunk.js.map": "/climax-coaches/static/js/453.48846132.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fef9f634.css",
+    "static/js/main.679994f2.js"
+  ]
+}
